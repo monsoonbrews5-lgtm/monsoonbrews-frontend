@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p1",
+    "title": "Coorg Arabica Reserve",
+    "price": 499,
+    "weight": "250g",
+    "rating": 4.8,
+    "inventory": 24,
+    "description": "Premium Arabica from the misty hills of Coorg, Karnataka. Notes of wild spices, honey, and subtle chocolate. Perfect for pour-over and French press.",
+    "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=400",
+    "tags": [
+      "premium",
+      "arabica",
+      "coorg"
+    ]
+  },
+  {
+    "id": "p2",
+    "title": "Nilgiri Frost Coffee",
+    "price": 599,
+    "weight": "250g",
+    "rating": 4.9,
+    "inventory": 18,
+    "description": "Rare frost-nipped Arabica from the Nilgiri mountains. Bright, floral notes with hints of citrus and caramel. A truly unique Indian coffee experience.",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400",
+    "tags": [
+      "premium",
+      "rare",
+      "nilgiri"
+    ]
+  },
+  {
+    "id": "p3",
+    "title": "Malabar Monsoon",
+    "price": 449,
+    "weight": "250g",
+    "rating": 4.7,
+    "inventory": 40,
+    "description": "Traditional monsooned coffee from the Malabar Coast. Low acidity with a smooth, full body and unique spicy undertones. Perfect for espresso.",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400",
+    "tags": [
+      "monsoon",
+      "malabar",
+      "espresso"
+    ]
+  },
+  {
+    "id": "p4",
+    "title": "Chickmagalur Estate",
+    "price": 399,
+    "weight": "250g",
+    "rating": 4.6,
+    "inventory": 30,
+    "description": "Single-estate Arabica from the birthplace of Indian coffee. Medium roast with notes of nuts, dark chocolate, and subtle spices.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+    "tags": [
+      "estate",
+      "arabica",
+      "medium-roast"
+    ]
+  },
+  {
+    "id": "p5",
+    "title": "Wayanad Robusta Gold",
+    "price": 349,
+    "weight": "250g",
+    "rating": 4.5,
+    "inventory": 45,
+    "description": "Premium Robusta from the hills of Wayanad, Kerala. Strong, bold, and perfect for traditional Indian filter coffee. Rich crema for espresso.",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=400",
+    "tags": [
+      "robusta",
+      "strong",
+      "kerala"
+    ]
+  },
+  {
+    "id": "p6",
+    "title": "Masala Chai Blend",
+    "price": 449,
+    "weight": "250g",
+    "rating": 4.8,
+    "inventory": 25,
+    "description": "Special blend infused with traditional Indian spices - cardamom, cinnamon, clove, and pepper. A perfect fusion of coffee and masala chai.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400",
+    "tags": [
+      "spiced",
+      "blend",
+      "seasonal"
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --max-w: 1200px;
+  --header-height: 96px; /* default header height, override inline on header if needed */
+
+  /* Theme variables */
+  --color-primary: #F59E0B; /* yellow-400 default site header */
+  --color-primary-dark: #D97706;
+  --color-cta-teal: #0F766E; /* teal-600 */
+  --color-cta-teal-dark: #0e6b62;
+  --color-on-primary: #000;
+}
+
+/* Marquee strip */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.marquee-wrapper { overflow: hidden; }
+.marquee-track { display: flex; width: 200%; animation: marquee 18s linear infinite; }
+.marquee-group { width: 50%; display: flex; gap: 2rem; white-space: nowrap; align-items: center; }
+
+.shimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.6) 50%, rgba(255,255,255,0) 100%);
+  transform: translateX(-100%);
+  animation: shimmer 1.2s linear infinite;
+}
+
+
+
